@@ -1,0 +1,60 @@
+<div class="footer">
+<div class= "footer-section row">
+    <div class="about col-lg-5 col-md-12 mb-4">
+        <h4>About Us</h4>
+        <p> Welcome to Hula Hoop Cafe, where great coffee, delicious food, and warm hospitality come together. We believe
+            that a café should be more than just a place to grab a drink—it should be a space where people can relax,
+            connect, and create memorable moments. </p>
+    </div> <!-- Contact Info -->
+    <div class=" contact-us  col-lg-3 col-md-6">
+        <h4>Contact Us</h4>
+        <ul class="contact-list">
+            <li><i class="fa-brands fa-square-instagram"></i> Instagram</li>
+            <li><i class="fa-brands fa-square-facebook"></i> Facebook</li>
+            <li><i class="fa-brands fa-square-x-twitter"></i> Twitter</li>
+            <li><i class="fa-brands fa-square-youtube"></i> YouTube</li>
+        </ul>
+    </div> <!-- Contact Form -->
+    <div class=" contact-form col-lg-4 col-md-6">
+        <h4>Send a Message</h4>
+        <form action="/contact" method="POST" class="needs-validation" novalidate>
+            <div class="mb-2"> <input type="text" name="name" class="form-control" placeholder="Your Name" required> 
+            <div class="invalid-feedback">Please enter your name.</div>
+            <div class="valid-feedback">Looks Good!</div>
+            </div>
+            <div class="mb-2"> <input type="email" name="email" class="form-control" placeholder="Your Email" required> 
+            <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+            <div class="mb-2"> <textarea name="message" class="form-control" rows="2" placeholder="Your Message" required></textarea> 
+            <div class="invalid-feedback">Please enter your message.</div>
+            <div class="valid-feedback">Looks Good!</div>
+            </div> <button
+                type="submit" class="btn btn-light w-100"> Send Message </button>
+        </form>
+    </div>
+    </div>
+    <hr>
+    <div class="rights">
+        <p class="text-center mb-0"> © 2025 Hula Hoop Cafe. All Rights Reserved. </p>
+    </div>
+    </div>
+    <script>
+        (() => {
+            'use strict';
+
+            const forms = document.querySelectorAll('.needs-validation');
+
+            Array.from(forms).forEach(form => {
+                form.addEventListener('submit', event => {
+                    if (!form.checkValidity()) {
+                        event.preventDefault();
+                        event.stopPropagation();
+                    }
+
+                    form.classList.add('was-validated');
+                }, false);
+            });
+        })();
+    </script>
+    
+    
