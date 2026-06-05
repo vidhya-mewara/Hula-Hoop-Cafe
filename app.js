@@ -17,6 +17,9 @@ app.get("/" , (req,res) => {
 app.get("/about-us", (req, res) => {
     res.render("about");
 })
+app.get("/explore", (req, res) => {
+    res.render("explore");
+})
 
 
 

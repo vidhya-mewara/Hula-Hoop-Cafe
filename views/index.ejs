@@ -1,5 +1,13 @@
 <% layout("/layouts/boilerplate"); %>
 <!-- Hero Content -->
+<!-- <div class="justify-content-center mt-4 ">
+    <input class="checkbox" type="checkbox"  id="checkbox">
+    <label class="checkbox-label" for="checkbox">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+        <span class="ball"></span>
+    </label>
+</div> -->
 <section class="container py-5">
     <div class="row align-items-center g-5">
 
@@ -24,10 +32,11 @@
                 welcoming atmosphere is designed to make every visit
                 special.
             </p>
-
-            <button class="btn btn-dark px-4 py-2 mt-3">
+            <form method="GET" action="/explore">
+            <button  class="btn btn-dark px-4 py-2 mt-3">
                 Explore More
             </button>
+            </form> 
         </div>
 
         <div class="col-lg-6">
@@ -44,7 +53,7 @@
 <section class="container py-5">
     <div class="text-center mb-5">
         <h2>Why People Love Us</h2>
-        <p class="text-muted">
+        <p class="text-secondary">
             Crafted with care, served with warmth.
         </p>
     </div>
@@ -55,7 +64,7 @@
             <div class="p-4">
                 <h1>☕</h1>
                 <h5>Fresh Coffee</h5>
-                <p class="text-muted">
+                <p class="text-secondary">
                     Expertly brewed coffee made from carefully selected beans.
                 </p>
             </div>
@@ -84,3 +93,18 @@
     </div>
 </section>
 
+<!-- <script>
+    const html = document.documentElement;
+        const checkbox = document.getElementById("checkbox");
+
+        // Load saved theme
+        const savedTheme = localStorage.getItem("theme") || "light";
+        html.setAttribute("data-bs-theme", savedTheme);
+        checkbox.checked = savedTheme === "dark";
+
+        checkbox.addEventListener("change", () => {
+            const theme = checkbox.checked ? "dark" : "light";
+            html.setAttribute("data-bs-theme", theme);
+            localStorage.setItem("theme", theme);
+        });
+</script> -->

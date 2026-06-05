@@ -25,13 +25,37 @@
                 <li class="nav-item">
                     <a class="nav-link" href="/about-us">About Us</a>
                 </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/explore">Explore</a>
+                </li>
             </ul>
         </div>
+        
 
     </div>
-    <!-- <div class="ms-auto">
-        <button id="themeToggle" class="btn btn-outline-light">
-            🌙 Dark Mode
-        </button>
-    </div> -->
+    <div class="justify-content-center mt-4 ms-auto">
+        <input class="checkbox" type="checkbox" id="checkbox">
+        <label class="checkbox-label" for="checkbox">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-sun"></i>
+            <span class="ball"></span>
+        </label>
+        
+    </div>
+   
 </nav>
+<script>
+    const html = document.documentElement;
+    const checkbox = document.getElementById("checkbox");
+
+    // Load saved theme
+    const savedTheme = localStorage.getItem("theme") || "light";
+    html.setAttribute("data-bs-theme", savedTheme);
+    checkbox.checked = savedTheme === "dark";
+
+    checkbox.addEventListener("change", () => {
+        const theme = checkbox.checked ? "dark" : "light";
+        html.setAttribute("data-bs-theme", theme);
+        localStorage.setItem("theme", theme);
+    });
+</script>
